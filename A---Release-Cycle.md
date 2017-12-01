@@ -1,4 +1,3 @@
-# Release Cycle.
 
 This document describes how both `Alpine` and `PHP` versions will be supported on this project.
 
